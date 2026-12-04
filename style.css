@@ -14,4 +14,11 @@
   grid-column: 1 / -1;
   margin: 24px auto !important;
   border-radius: 16px;
+}.portfolio-grid h3 {
+  margin: 12px 0 8px !important;
+  line-height: 1.5;
+}
+
+.portfolio-grid > img {
+  margin: 8px auto 22px !important;
 }
