@@ -102,14 +102,14 @@ margin: 0 auto;
   }
 
   .hero-content {
-    order: 1 !important;
+    order: 2 !important;
     position: relative !important;
     width: 100% !important;
     z-index: 2 !important;
   }
 
   .hero-art {
-    order: 2 !important;
+    order: 1 !important;
     position: relative !important;
     width: 100% !important;
     margin: 0 auto 25px !important;
