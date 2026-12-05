@@ -90,4 +90,46 @@ margin: 0 auto;
     height: auto !important;
     margin: 0 auto !important;
   }
+@media (max-width: 760px) {
+  .hero {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    gap: 20px !important;
   }
+
+  .hero-content {
+    order: 1 !important;
+    position: relative !important;
+    width: 100% !important;
+    z-index: 2 !important;
+  }
+
+  .hero-art {
+    order: 2 !important;
+    position: relative !important;
+    width: 100% !important;
+    margin: 0 auto 25px !important;
+    z-index: 1 !important;
+  }
+
+  .hero-art img {
+    display: block !important;
+    width: 68% !important;
+    max-width: 300px !important;
+    height: auto !important;
+    margin: 0 auto !important;
+  }
+
+  .intro-section {
+    position: relative !important;
+    display: block !important;
+    clear: both !important;
+    margin-top: 70px !important;
+    padding-top: 30px !important;
+    z-index: 10 !important;
+    background: var(--paper) !important;
+    }
