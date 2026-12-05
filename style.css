@@ -90,7 +90,7 @@ margin: 0 auto;
     height: auto !important;
     margin: 0 auto !important;
   }
-@media (max-width: 760px) {
+}@media (max-width: 760px) {
   .hero {
     display: flex !important;
     flex-direction: column !important;
