@@ -61,4 +61,33 @@ margin: 0 auto;
     margin-top: 35px !important;
     z-index: 2 !important;
   }
-                        }
+                        }@media (max-width: 760px) {
+  .hero {
+    display: flex !important;
+    flex-direction: column !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    gap: 25px !important;
+  }
+
+  .hero-content {
+    position: relative !important;
+    order: 1 !important;
+    width: 100% !important;
+    z-index: 2 !important;
+  }
+
+  .hero-art {
+    position: relative !important;
+    order: 2 !important;
+    width: 100% !important;
+    margin: 0 auto 25px !important;
+  }
+
+  .hero-art img {
+    width: 68% !important;
+    height: auto !important;
+    margin: 0 auto !important;
+  }
+  }
