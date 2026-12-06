@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="گالری نمونه‌کارهای فرمیا؛ طراحی هویت بصری، برندینگ و دکوراسیون داخلی">
+<title>نمونه‌کارها | فرمیا Formia</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --cream:#f7f3eb;
+  --dark:#201d19;
+  --gold:#b18b52;
+  --muted:#81796e;
+}
+
+* {box-sizing:border-box}
+
+body {
+  margin:0;
+  background:var(--cream);
+  color:var(--dark);
+  font-family:'Vazirmatn',Tahoma,sans-serif;
+}
+
+a {text-decoration:none;color:inherit}
+
+header {
+  padding:22px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid #e5ded2;
+}
+
+.logo {
+  font-size:25px;
+  font-weight:800;
+  letter-spacing:2px;
+}
+
+.logo span {color:var(--gold)}
+
+.back {
+  border:1px solid var(--gold);
+  padding:9px 20px;
+  border-radius:30px;
+  font-size:13px;
+}
+
+.hero {
+  text-align:center;
+  padding:75px 20px 48px;
+}
+
+.eyebrow {
+  color:var(--gold);
+  font-size:12px;
+  letter-spacing:3px;
+}
+
+.hero h1 {
+  font-size:34px;
+  margin:14px 0;
+  font-weight:700;
+}
+
+.hero p {
+  color:var(--muted);
+  font-size:14px;
+  line-height:2.2;
+}
+
+.filters {
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  flex-wrap:wrap;
+  padding:10px 15px 38px;
+}
+
+.filter {
+  border:1px solid #d9cdbb;
+  background:transparent;
+  padding:11px 23px;
+  border-radius:30px;
+  font-family:inherit;
+  font-size:13px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.filter.active,
+.filter:hover {
+  background:var(--dark);
+  color:white;
+  border-color:var(--dark);
+}
+
+.gallery {
+  max-width:1150px;
+  margin:auto;
+  padding:0 25px 75px;
+}
+
+.category-title {
+  display:flex;
+  align-items:center;
+  gap:15px;
+  margin:25px 0;
+}
+
+.category-title h2 {
+  font-size:20px;
+  font-weight:600;
+  white-space:nowrap;
+}
+
+.category-title span {
+  height:1px;
+  background:#d9cdbb;
+  flex:1;
+}
+
+.grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:23px;
+  margin-bottom:65px;
+}
+
+.card {
+  background:white;
+  border-radius:13px;
+  overflow:hidden;
+  transition:.3s;
+  border:1px solid #eee8df;
+}
+
+.card:hover {
+  transform:translateY(-5px);
+  box-shadow:0 12px 30px #00000012;
+}
+
+.card img {
+  width:100%;
+  aspect-ratio:4/3;
+  object-fit:cover;
+  display:block;
+  background:#e8e0d3;
+}
+
+.card-info {padding:17px}
+
+.card-info h3 {
+  font-size:15px;
+  margin:0 0 7px;
+}
+
+.card-info p {
+  font-size:12px;
+  color:var(--muted);
+  margin:0;
+}
+
+footer {
+  background:var(--dark);
+  color:white;
+  text-align:center;
+  padding:48px 20px;
+}
+
+footer h2 {
+  font-size:24px;
+  margin:0 0 12px;
+}
+
+footer p {
+  color:#c6bdae;
+  font-size:13px;
+  line-height:2;
+}
+
+.contact {
+  display:inline-block;
+  margin-top:15px;
+  background:var(--gold);
+  color:white;
+  padding:12px 30px;
+  border-radius:30px;
+  font-size:13px;
+}
+
+.copyright {
+  margin-top:35px;
+  color:#9e968b;
+  font-size:11px;
+}
+
+.hidden {display:none!important}
+
+@media(max-width:750px) {
+  .grid {grid-template-columns:repeat(2,1fr);gap:13px}
+  .hero {padding:55px 15px 35px}
+  .hero h1 {font-size:27px}
+  .gallery {padding:0 14px 45px}
+  .card-info {padding:12px}
+  .card-info h3 {font-size:13px}
+}
+
+@media(max-width:420px) {
+  .grid {gap:10px}
+  .card-info p {font-size:11px}
+  .logo {font-size:21px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a class="logo" href="index.html">FORMIA<span>.</span></a>
+  <a class="back" href="index.html">بازگشت به صفحه اصلی ←</a>
+</header>
+
+<section class="hero">
+  <div class="eyebrow">FORMIA PORTFOLIO</div>
+  <h1>گالری نمونه‌کارهای فرمیا</h1>
+  <p>
+    مجموعه‌ای از ایده‌ها، خلاقیت‌ها و تجربه‌های طراحی
+    <br>
+    هر پروژه، داستانی از یک هویت منحصربه‌فرد
+  </p>
+</section>
+
+<div class="filters">
+  <button class="filter active" data-filter="all">همه نمونه‌کارها</button>
+  <button class="filter" data-filter="brand">هویت بصری و برندینگ</button>
+  <button class="filter" data-filter="print">اقلام اداری و تبلیغاتی</button>
+  <button class="filter" data-filter="space">طراحی فضا</button>
+</div>
+
+<main class="gallery">
+
+<section class="group" data-group="brand">
+  <div class="category-title">
+    <h2>هویت بصری و برندینگ</h2>
+    <span></span>
+  </div>
+
+  <div class="grid">
+
+    <article class="card">
+      <img src="https://raw.githubusercontent.com/maryammb65/formia-site-backup/main/formia-brand-identity.jpg" alt="هویت بصری فرمیا">
+      <div class="card-info">
+        <h3>هویت بصری فرمیا</h3>
+        <p>طراحی هویت برند</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://raw.githubusercontent.com/maryammb65/formia-site-backup/main/pmu-brand-identity.jpg" alt="برند PMU Maryam B">
+      <div class="card-info">
+        <h3>PMU Maryam B</h3>
+        <p>هویت بصری زیبایی</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://raw.githubusercontent.com/maryammb65/formia-site-backup/main/pmu-branding.jpg" alt="برندینگ زیبایی">
+      <div class="card-info">
+        <h3>برندینگ زیبایی</h3>
+        <p>طراحی هویت تجاری</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://raw.githubusercontent.com/maryammb65/formia-site-backup/main/formia-optical-branding.jpg" alt="برندینگ اپتیک">
+      <div class="card-info">
+        <h3>برندینگ اپتیک</h3>
+        <p>هویت بصری تخصصی</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://raw.githubusercontent.com/maryammb65/formia-site-backup/main/neurosurgery-branding.jpg" alt="برندینگ جراحی مغز و اعصاب">
+      <div class="card-info">
+        <h3>برندینگ پزشکی</h3>
+        <p>هویت بصری تخصصی</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://raw.githubusercontent.com/maryammb65/formia-site-backup/main/stem-cell-branding.jpg" alt="برندینگ سلول بنیادی">
+      <div class="card-info">
+        <h3>برندینگ سلول بنیادی</h3>
+        <p>طراحی هویت پزشکی</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://raw.githubusercontent.com/maryammb65/formia-site-backup/main/womens-health-branding.jpg" alt="برندینگ سلامت بانوان">
+      <div class="card-info">
+        <h3>سلامت بانوان</h3>
+        <p>هویت بصری پزشکی</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="group" data-group="print">
+  <div class="category-title">
+    <h2>اقلام اداری و تبلیغاتی</h2>
+    <span></span>
+  </div>
+
+  <div class="grid">
+
+    <article class="card">
+      <img src="https://raw.githubusercontent.com/maryammb65/formia-site-backup/main/formia-stationery.jpg" alt="اقلام اداری فرمیا">
+      <div class="card-info">
+        <h3>اقلام اداری فرمیا</h3>
+        <p>طراحی ست اداری</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://raw.githubusercontent.com/maryammb65/formia-site-backup/main/medical-business-card.jpg" alt="کارت ویزیت پزشکی">
+      <div class="card-info">
+        <h3>کارت ویزیت پزشکی</h3>
+        <p>طراحی کارت ویزیت</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://raw.githubusercontent.com/maryammb65/formia-site-backup/main/medical-prescription.jpg" alt="نسخه پزشکی">
+      <div class="card-info">
+        <h3>نسخه پزشکی</h3>
+        <p>طراحی اوراق تخصصی</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://raw.githubusercontent.com/maryammb65/formia-site-backup/main/medical-letterhead-a5.jpg" alt="سربرگ پزشکی">
+      <div class="card-info">
+        <h3>سربرگ پزشکی A5</h3>
+        <p>طراحی اوراق اداری</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="group" data-group="space">
+  <div class="category-title">
+    <h2>طراحی فضا و دکوراسیون داخلی</h2>
+    <span></span>
+  </div>
+
+  <div class="grid">
+
+    <article class="card">
+      <img src="https://raw.githubusercontent.com/maryammb65/formia-site-backup/main/formia-studio-interior.jpg" alt="دکوراسیون استودیو فرمیا">
+      <div class="card-info">
+        <h3>استودیو فرمیا</h3>
+        <p>طراحی دکوراسیون داخلی</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://raw.githubusercontent.com/maryammb65/formia-site-backup/main/pmu-clinic-interior.jpg" alt="دکوراسیون کلینیک زیبایی">
+      <div class="card-info">
+        <h3>کلینیک زیبایی</h3>
+        <p>طراحی فضای داخلی</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <h2>FORMIA</h2>
+  <p>ایده‌های شما، هویت بصری ماندگار</p>
+  <a class="contact" href="https://wa.me/989378586262">ارتباط با فرمیا</a>
+  <div class="copyright">© FORMIA — طراحی با خلاقیت و دقت</div>
+</footer>
+
+<script>
+const buttons = document.querySelectorAll('.filter');
+const groups = document.querySelectorAll('.group');
+
+buttons.forEach(button => {
+  button.addEventListener('click', () => {
+    const selected = button.dataset.filter;
+
+    buttons.forEach(item => item.classList.remove('active'));
+    button.classList.add('active');
+
+    groups.forEach(group => {
+      group.classList.toggle(
+        'hidden',
+        selected !== 'all' && group.dataset.group !== selected
+      );
+    });
+  });
+});
+</script>
+
+</body>
+  </html>
+  
